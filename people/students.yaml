@@ -1,35 +1,28 @@
 -
-  name: "João Pedro Pirola"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
-  picture: "./pictures/joao_pirola.jpeg"
-  url: "https://www.linkedin.com/in/jo%C3%A3o-pedro-pirola-86b5a7224?originalSubdomain=br"
-
--
   name: "João Victor Russo Izzi"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
+  affiliation: "PIPGEs-UFSCar/USP"
+  affiliation_link: "https://www.pipges.ufscar.br/pt-br/front-page"
   picture: "./pictures/joao_izzi.jpeg"
   url: "http://lattes.cnpq.br/9740934146649608"
 
 -
   name: "Luben Miguel Cruz Cabezas"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
+  affiliation: "PIPGEs-UFSCar/USP"
+  affiliation_link: "https://www.pipges.ufscar.br/pt-br/front-page"
   picture: "./pictures/luben.jpg"
   url: "https://monoxido45.github.io/"
 
 -
   name: "Rodrigo Ferrari Lucas Lassance"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
+  affiliation: "PIPGEs-UFSCar/USP"
+  affiliation_link: "https://www.pipges.ufscar.br/pt-br/front-page"
   picture: "./pictures/lassance.jpeg"
   url: "http://lattes.cnpq.br/0144182126656286"
 
 -
   name: "Vagner Silva Santos"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "https://www.des.ufscar.br/"
+  affiliation: "PIPGEs-UFSCar/USP"
+  affiliation_link: "https://www.pipges.ufscar.br/pt-br/front-page"
   picture: "./pictures/vagnao.jpg"
   url: "http://lattes.cnpq.br/9534896027652446"
 

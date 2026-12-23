@@ -7,7 +7,7 @@
 
 -
   name: "Luís Gustavo Esteves"
-  affiliation: "MAE-IME-USP"
+  affiliation: "IME-USP"
   affiliation_link: "https://www.ime.usp.br/mae"
   picture: "./pictures/esteves.jpg"
   url: "http://buscatextual.cnpq.br/buscatextual/visualizacv.do?metodo=apresentar&id=K4799356J6"
@@ -50,8 +50,8 @@
   
 -
   name: "Rafael B. Stern"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
+  affiliation: "IME-USP"
+  affiliation_link: "https://www.ime.usp.br/mae/"
   picture: "./pictures/stern.jpg"
   url: "https://www.rafaelstern.science/"
 

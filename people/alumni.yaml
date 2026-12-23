@@ -1,4 +1,11 @@
 -
+  name: "João Pedro Pirola"
+  affiliation: "DEs-UFSCar"
+  affiliation_link: "http://www.des.ufscar.br/"
+  picture: "./pictures/joao_pirola.jpeg"
+  url: "https://www.linkedin.com/in/jo%C3%A3o-pedro-pirola-86b5a7224?originalSubdomain=br"
+
+-
   name: "Mateus Piovezan Otto"
   affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "http://www.des.ufscar.br/"
@@ -22,7 +29,7 @@
 
 -
   name: "Felipe Hernandez Bisca"
-  affiliation: "DEs-UFSCar"
+  affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "http://www.des.ufscar.br/"
   picture: "./pictures/bisca.jpg"
   url: "http://lattes.cnpq.br/0098305106881719"
@@ -38,15 +45,15 @@
 
 -
   name: "João C. P. Ferreira"
-  affiliation: "DEs-UFSCar"
+  affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "http://www.des.ufscar.br/"
   picture: "./pictures/poloniato.jpg"
   url: "http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4449302H5"
 
 -
   name: "Marco Inacio"
-  affiliation: "DEs-UFSCar"
-  affiliation_link: "http://www.des.ufscar.br/"
+  affiliation: "PIPGEs-UFSCar/USP"
+  affiliation_link: "https://www.pipges.ufscar.br/pt-br/front-page"
   picture: "./pictures/inacio.png"
   url: "http://marcoinacio.com/"
 
@@ -81,7 +88,7 @@
 
 -
   name: "Afonso F. Vaz"
-  affiliation: "DEs-UFSCar"
+  affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "http://www.des.ufscar.br/"
   picture: "./pictures/vaz.jpg"
   url: "http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K8153743U8"  
@@ -95,7 +102,7 @@
 
 -
   name: "Mateus Borges Comito"
-  affiliation: "DEs-UFSCar"
+  affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "https://www.df.ufscar.br/ef"
   picture: "./pictures/mateus_borges.jpg"
   url: "http://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K2429222Y3"
@@ -116,7 +123,7 @@
 
 -
   name: "João Flávio"
-  affiliation: "DEs-UFSCar"
+  affiliation: "PIPGEs-UFSCar/USP"
   affiliation_link: "http://www.des.ufscar.br/"
   picture: "./pictures/joao_flavio.jpeg"
   url: "https://www.linkedin.com/in/jo%C3%A3o-fl%C3%A1vio-12a21b77/"
